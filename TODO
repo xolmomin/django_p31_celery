@@ -1,0 +1,11 @@
+
+Message broker
+rabbitmq
+
+redis
+
+
+celery -A root worker -l INFO
+celery -A root flower
+celery -A root beat -l INFO --scheduler django_celery_beat.schedulers:DatabaseScheduler
+
